@@ -41,7 +41,7 @@ async def menu(update: Update, context: ContextTypes.DEFAULT_TYPE):
         answer = "🚚 Отправляем заказы по России через СДЭК. Условия и сроки уточняйте у менеджера."
 
     elif choice == "👨‍💼 Связаться с менеджером":
-        answer = "👨‍💼 Напишите нашему менеджеру для оформления заказа."
+                    answer = "👨‍💼 Наш менеджер iVANTA STORE: https://t.me/iVANTA_MANAGER"
 
     else:
         answer = "Выберите раздел в меню ниже."
